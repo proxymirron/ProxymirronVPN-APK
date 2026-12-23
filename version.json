@@ -2,6 +2,6 @@
   "version_code": 86,
   "version_name": "0.2-beta",
   "apk_url": "https://github.com/proxymirron/ProxymirronVPN-APK/releases/latest/download/ProxymirronVPN-arm64.apk",
-  "apk_sha256": "95bbf38872983b90e1be701d3c73f3352a47410a091fd6f87f1d6e71298fa630",
+  "apk_sha256": "759ad7c361f975b6717000baf24b7c23cbf77176b0efe1ee439603ddb66777ed",
   "notes": "Исправления по итогам E2E-тестирования: логотип на экране входа, переносы строк в диалоге внешней подписки, статус подписки без аккаунта, описание методов пинга, доступность, дедупликация в «Мои подписки»."
 }
