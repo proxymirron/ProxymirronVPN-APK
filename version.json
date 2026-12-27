@@ -1,7 +1,7 @@
 {
-  "version_code": 88,
-  "version_name": "0.4-beta",
+  "version_code": 89,
+  "version_name": "0.4.1",
   "apk_url": "https://github.com/proxymirron/ProxymirronVPN-APK/releases/latest/download/ProxymirronVPN-arm64.apk",
-  "apk_sha256": "961edee33ac81319c0cb9ae276a5204a3c50ec184b246ab404cee93d9c2a9658",
-  "notes": "Устройства: карточки с моделью, платформой, последней активностью, HWID, переименование и «Это устройство». Вход через бота: имя вместо «Гость», статус подписки не зависает на «загружается»."
+  "apk_sha256": "d0da4cb2bc4e789822f20b52f6f81e07b90a275cb6d0eaa29b9dcafc74692a3c",
+  "notes": "Фикс: серверы не загружались после входа (зацикленный ретрай статуса подписки выбрасывал на гостя)."
 }
