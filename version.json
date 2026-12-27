@@ -1,7 +1,7 @@
 {
-  "version_code": 86,
-  "version_name": "0.2-beta",
+  "version_code": 87,
+  "version_name": "0.3-beta",
   "apk_url": "https://github.com/proxymirron/ProxymirronVPN-APK/releases/latest/download/ProxymirronVPN-arm64.apk",
-  "apk_sha256": "759ad7c361f975b6717000baf24b7c23cbf77176b0efe1ee439603ddb66777ed",
-  "notes": "Исправления по итогам E2E-тестирования: логотип на экране входа, переносы строк в диалоге внешней подписки, статус подписки без аккаунта, описание методов пинга, доступность, дедупликация в «Мои подписки»."
+  "apk_sha256": "418088eac161bfb77ba3194bf98ba3b6c034c3bee99b57a5b022d1a41ad90e6f",
+  "notes": "Вход через бота: открывается приложение Telegram (tg://), а не веб-страница; фолбэк на https://t.me при отсутствии Telegram."
 }
