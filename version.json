@@ -1,7 +1,7 @@
 {
-  "version_code": 87,
-  "version_name": "0.3-beta",
+  "version_code": 88,
+  "version_name": "0.4-beta",
   "apk_url": "https://github.com/proxymirron/ProxymirronVPN-APK/releases/latest/download/ProxymirronVPN-arm64.apk",
-  "apk_sha256": "418088eac161bfb77ba3194bf98ba3b6c034c3bee99b57a5b022d1a41ad90e6f",
-  "notes": "Вход через бота: открывается приложение Telegram (tg://), а не веб-страница; фолбэк на https://t.me при отсутствии Telegram."
+  "apk_sha256": "961edee33ac81319c0cb9ae276a5204a3c50ec184b246ab404cee93d9c2a9658",
+  "notes": "Устройства: карточки с моделью, платформой, последней активностью, HWID, переименование и «Это устройство». Вход через бота: имя вместо «Гость», статус подписки не зависает на «загружается»."
 }
