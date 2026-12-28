@@ -1,7 +1,7 @@
 {
-  "version_code": 89,
-  "version_name": "0.4.1",
+  "version_code": 90,
+  "version_name": "0.4.2",
   "apk_url": "https://github.com/proxymirron/ProxymirronVPN-APK/releases/latest/download/ProxymirronVPN-arm64.apk",
-  "apk_sha256": "d0da4cb2bc4e789822f20b52f6f81e07b90a275cb6d0eaa29b9dcafc74692a3c",
-  "notes": "Фикс: серверы не загружались после входа (зацикленный ретрай статуса подписки выбрасывал на гостя)."
+  "apk_sha256": "0d659046c564e203458551b090322fbd958cd8f51dfebe7f10ffcba28c70630d",
+  "notes": "Неверный логин/пароль: понятная плашка «Неверный email или пароль». Истёкшая подписка в «Аккаунте»: красный статус и баннер «Срок действия подписки истёк»."
 }
