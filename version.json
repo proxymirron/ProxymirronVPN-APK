@@ -1,7 +1,7 @@
 {
-  "version_code": 90,
-  "version_name": "0.4.2",
+  "version_code": 91,
+  "version_name": "0.4.3",
   "apk_url": "https://github.com/proxymirron/ProxymirronVPN-APK/releases/latest/download/ProxymirronVPN-arm64.apk",
-  "apk_sha256": "0d659046c564e203458551b090322fbd958cd8f51dfebe7f10ffcba28c70630d",
-  "notes": "Неверный логин/пароль: понятная плашка «Неверный email или пароль». Истёкшая подписка в «Аккаунте»: красный статус и баннер «Срок действия подписки истёк»."
+  "apk_sha256": "2afcd63107feaf8580496887e6da454de0a4e83ccbcdf8b6e1eff9e6ffd20cc8",
+  "notes": "Вход через Google. Раздел «Привязанные аккаунты»: Telegram (привязка через бота), Email, Google."
 }
